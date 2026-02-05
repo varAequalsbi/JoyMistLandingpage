@@ -13,7 +13,7 @@ const JoymistLanding = () => {
       description: "Dapatkan kesegaran menthol dan peppermint untuk tubuh yang segar sepanjang hari. Cocok untuk aktivitas berat/olahraga.",
       color: "bg-blue-50",
       accent: "text-blue-600",
-      imgPlaceholder: "/api/placeholder/300/400", // Replace with your 'Active Fresh' image
+      imgPlaceholder: "public/Images/ActiveFresh.png", // Replace with your 'Active Fresh' image
       links: { shopee: "#", tokped: "#", wa: "#" }
     },
     {
@@ -23,7 +23,7 @@ const JoymistLanding = () => {
       description: "Aroma therapy yang menenangkan. Membantu relaksasi, mengurangi stress, dan meningkatkan konsentrasi.",
       color: "bg-green-50",
       accent: "text-green-600",
-      imgPlaceholder: "/api/placeholder/300/400", // Replace with your 'Herbal Calm' image
+      imgPlaceholder: "public/Images/HerbalCalm.png", // Replace with your 'Herbal Calm' image
       links: { shopee: "#", tokped: "#", wa: "#" }
     },
     {
@@ -33,7 +33,7 @@ const JoymistLanding = () => {
       description: "Bye ketiak hitam! Dengan Niacinamide dan Ekstrak Aloe Vera untuk mencerahkan dan melembutkan kulit.",
       color: "bg-teal-50",
       accent: "text-teal-600",
-      imgPlaceholder: "/api/placeholder/300/400", // Replace with your 'Whitening' image
+      imgPlaceholder: "public/Images/WhiteningBrightCare.png", // Replace with your 'Whitening' image
       links: { shopee: "#", tokped: "#", wa: "#" }
     },
     {
@@ -43,7 +43,7 @@ const JoymistLanding = () => {
       description: "Non-parfum. Mengandalkan tawas & clove oil alami. Bebas bau badan tanpa mengganggu aroma parfum favoritmu.",
       color: "bg-gray-50",
       accent: "text-gray-600",
-      imgPlaceholder: "/api/placeholder/300/400", // Replace with your 'Pure Essence' image
+      imgPlaceholder: "public/Images/PureEssence.png", // Replace with your 'Pure Essence' image
       links: { shopee: "#", tokped: "#", wa: "#" }
     }
   ];
