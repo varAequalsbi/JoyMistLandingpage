@@ -19,7 +19,7 @@ const JoymistLanding = () => {
     {
       id: 2,
       name: "Herbal Calm",
-      price: "IDR 35.000",
+      price: "IDR 45.000",
       description: "Aroma therapy yang menenangkan. Membantu relaksasi, mengurangi stress, dan meningkatkan konsentrasi.",
       color: "bg-green-50",
       accent: "text-green-600",
@@ -29,7 +29,7 @@ const JoymistLanding = () => {
     {
       id: 3,
       name: "Whitening Bright Care",
-      price: "IDR 38.000",
+      price: "IDR 65.000",
       description: "Bye ketiak hitam! Dengan Niacinamide dan Ekstrak Aloe Vera untuk mencerahkan dan melembutkan kulit.",
       color: "bg-teal-50",
       accent: "text-teal-600",
@@ -39,7 +39,7 @@ const JoymistLanding = () => {
     {
       id: 4,
       name: "Pure Essence",
-      price: "IDR 35.000",
+      price: "IDR 25.000",
       description: "Non-parfum. Mengandalkan tawas & clove oil alami. Bebas bau badan tanpa mengganggu aroma parfum favoritmu.",
       color: "bg-gray-50",
       accent: "text-gray-600",
@@ -113,7 +113,7 @@ const JoymistLanding = () => {
             <div className="absolute w-72 h-72 bg-teal-200 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-2000 bottom-0 left-10"></div>
             
             {/* Placeholder for Hero Image (Group of bottles) */}
-            <div className="relative z-10 bg-white p-4 rounded-2xl shadow-2xl rotate-3 transform hover:rotate-0 transition duration-500">
+            <div className="relative z-10 bg-white p-4 rounded-2xl shadow-2xl">
                <img src="Images/JoyMistCollection.png" alt="Joymist Collection" className="rounded-xl w-full max-w-sm object-cover" />
             </div>
           </div>
