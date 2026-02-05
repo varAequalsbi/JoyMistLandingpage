@@ -114,7 +114,7 @@ const JoymistLanding = () => {
             
             {/* Placeholder for Hero Image (Group of bottles) */}
             <div className="relative z-10 bg-white p-4 rounded-2xl shadow-2xl rotate-3 transform hover:rotate-0 transition duration-500">
-               <img src="/api/placeholder/500/500" alt="Joymist Collection" className="rounded-xl w-full max-w-sm object-cover" />
+               <img src="Images/JoyMistCollection.png" alt="Joymist Collection" className="rounded-xl w-full max-w-sm object-cover" />
             </div>
           </div>
         </div>
